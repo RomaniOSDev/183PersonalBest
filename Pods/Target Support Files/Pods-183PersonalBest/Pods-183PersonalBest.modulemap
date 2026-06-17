@@ -1,0 +1,6 @@
+framework module Pods_183PersonalBest {
+  umbrella header "Pods-183PersonalBest-umbrella.h"
+
+  export *
+  module * { export * }
+}

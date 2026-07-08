@@ -46,6 +46,17 @@
 		300E55052FE2BFBD00328220 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300E54D62FE2BFBC00328220 /* AppDelegate.swift */; };
 		300E55062FE2BFBD00328220 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300E54DD2FE2BFBC00328220 /* SceneDelegate.swift */; };
 		300E55072FE2BFBD00328220 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300E54DE2FE2BFBC00328220 /* ViewController.swift */; };
+		LF0A4B012FE2BFBD00328220 /* CalendarGateEvaluator.swift in Sources */ = {isa = PBXBuildFile; fileRef = LF0A4B002FE2BFBC00328220 /* CalendarGateEvaluator.swift */; };
+		LF0A4B032FE2BFBD00328220 /* DeferredLaunchCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = LF0A4B022FE2BFBC00328220 /* DeferredLaunchCanvas.swift */; };
+		LF0A4B052FE2BFBD00328220 /* LaunchDestination.swift in Sources */ = {isa = PBXBuildFile; fileRef = LF0A4B042FE2BFBC00328220 /* LaunchDestination.swift */; };
+		LF0A4B072FE2BFBD00328220 /* LaunchFlowResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = LF0A4B062FE2BFBC00328220 /* LaunchFlowResolver.swift */; };
+		LF0A4B092FE2BFBD00328220 /* LaunchFlowSecrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = LF0A4B082FE2BFBC00328220 /* LaunchFlowSecrets.swift */; };
+		LF0A4B0B2FE2BFBD00328220 /* LaunchSessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = LF0A4B0A2FE2BFBC00328220 /* LaunchSessionStore.swift */; };
+		LF0A4B0D2FE2BFBD00328220 /* LaunchStagingState.swift in Sources */ = {isa = PBXBuildFile; fileRef = LF0A4B0C2FE2BFBC00328220 /* LaunchStagingState.swift */; };
+		LF0A4B0F2FE2BFBD00328220 /* RemoteEntryProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = LF0A4B0E2FE2BFBC00328220 /* RemoteEntryProbe.swift */; };
+		LF0A4B112FE2BFBD00328220 /* RemoteEntryURLComposer.swift in Sources */ = {isa = PBXBuildFile; fileRef = LF0A4B102FE2BFBC00328220 /* RemoteEntryURLComposer.swift */; };
+		LF0A4B132FE2BFBD00328220 /* RootWindowPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = LF0A4B122FE2BFBC00328220 /* RootWindowPresenter.swift */; };
+		LF0A4B152FE2BFBD00328220 /* WebDocumentSurfaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = LF0A4B142FE2BFBC00328220 /* WebDocumentSurfaceView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -93,6 +104,17 @@
 		40E70EC421DB1DEE30DE19D6 /* Pods-183PersonalBest.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-183PersonalBest.release.xcconfig"; path = "Target Support Files/Pods-183PersonalBest/Pods-183PersonalBest.release.xcconfig"; sourceTree = "<group>"; };
 		851997C39621FADEA36524B7 /* Pods_183PersonalBest.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_183PersonalBest.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		9ADA578949ABA26DA2CDC0AC /* Pods-183PersonalBest.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-183PersonalBest.debug.xcconfig"; path = "Target Support Files/Pods-183PersonalBest/Pods-183PersonalBest.debug.xcconfig"; sourceTree = "<group>"; };
+		LF0A4B002FE2BFBC00328220 /* CalendarGateEvaluator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarGateEvaluator.swift; sourceTree = "<group>"; };
+		LF0A4B022FE2BFBC00328220 /* DeferredLaunchCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeferredLaunchCanvas.swift; sourceTree = "<group>"; };
+		LF0A4B042FE2BFBC00328220 /* LaunchDestination.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchDestination.swift; sourceTree = "<group>"; };
+		LF0A4B062FE2BFBC00328220 /* LaunchFlowResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchFlowResolver.swift; sourceTree = "<group>"; };
+		LF0A4B082FE2BFBC00328220 /* LaunchFlowSecrets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchFlowSecrets.swift; sourceTree = "<group>"; };
+		LF0A4B0A2FE2BFBC00328220 /* LaunchSessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchSessionStore.swift; sourceTree = "<group>"; };
+		LF0A4B0C2FE2BFBC00328220 /* LaunchStagingState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchStagingState.swift; sourceTree = "<group>"; };
+		LF0A4B0E2FE2BFBC00328220 /* RemoteEntryProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteEntryProbe.swift; sourceTree = "<group>"; };
+		LF0A4B102FE2BFBC00328220 /* RemoteEntryURLComposer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteEntryURLComposer.swift; sourceTree = "<group>"; };
+		LF0A4B122FE2BFBC00328220 /* RootWindowPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootWindowPresenter.swift; sourceTree = "<group>"; };
+		LF0A4B142FE2BFBC00328220 /* WebDocumentSurfaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebDocumentSurfaceView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -183,6 +205,24 @@
 			path = Views;
 			sourceTree = "<group>";
 		};
+		LF0A4B162FE2BFBC00328220 /* LaunchFlow */ = {
+			isa = PBXGroup;
+			children = (
+				LF0A4B002FE2BFBC00328220 /* CalendarGateEvaluator.swift */,
+				LF0A4B022FE2BFBC00328220 /* DeferredLaunchCanvas.swift */,
+				LF0A4B042FE2BFBC00328220 /* LaunchDestination.swift */,
+				LF0A4B062FE2BFBC00328220 /* LaunchFlowResolver.swift */,
+				LF0A4B082FE2BFBC00328220 /* LaunchFlowSecrets.swift */,
+				LF0A4B0A2FE2BFBC00328220 /* LaunchSessionStore.swift */,
+				LF0A4B0C2FE2BFBC00328220 /* LaunchStagingState.swift */,
+				LF0A4B0E2FE2BFBC00328220 /* RemoteEntryProbe.swift */,
+				LF0A4B102FE2BFBC00328220 /* RemoteEntryURLComposer.swift */,
+				LF0A4B122FE2BFBC00328220 /* RootWindowPresenter.swift */,
+				LF0A4B142FE2BFBC00328220 /* WebDocumentSurfaceView.swift */,
+			);
+			path = LaunchFlow;
+			sourceTree = "<group>";
+		};
 		300E54DF2FE2BFBC00328220 /* 183PersonalBest */ = {
 			isa = PBXGroup;
 			children = (
@@ -190,6 +230,7 @@
 				300E54BC2FE2BFBC00328220 /* Services */,
 				300E54C12FE2BFBC00328220 /* ViewModels */,
 				300E54D52FE2BFBC00328220 /* Views */,
+				LF0A4B162FE2BFBC00328220 /* LaunchFlow */,
 				300E54D62FE2BFBC00328220 /* AppDelegate.swift */,
 				300E54D72FE2BFBC00328220 /* Assets.xcassets */,
 				300E54D82FE2BFBC00328220 /* Info.plist */,
@@ -361,6 +402,17 @@
 				300E55052FE2BFBD00328220 /* AppDelegate.swift in Sources */,
 				300E55062FE2BFBD00328220 /* SceneDelegate.swift in Sources */,
 				300E55072FE2BFBD00328220 /* ViewController.swift in Sources */,
+				LF0A4B012FE2BFBD00328220 /* CalendarGateEvaluator.swift in Sources */,
+				LF0A4B032FE2BFBD00328220 /* DeferredLaunchCanvas.swift in Sources */,
+				LF0A4B052FE2BFBD00328220 /* LaunchDestination.swift in Sources */,
+				LF0A4B072FE2BFBD00328220 /* LaunchFlowResolver.swift in Sources */,
+				LF0A4B092FE2BFBD00328220 /* LaunchFlowSecrets.swift in Sources */,
+				LF0A4B0B2FE2BFBD00328220 /* LaunchSessionStore.swift in Sources */,
+				LF0A4B0D2FE2BFBD00328220 /* LaunchStagingState.swift in Sources */,
+				LF0A4B0F2FE2BFBD00328220 /* RemoteEntryProbe.swift in Sources */,
+				LF0A4B112FE2BFBD00328220 /* RemoteEntryURLComposer.swift in Sources */,
+				LF0A4B132FE2BFBD00328220 /* RootWindowPresenter.swift in Sources */,
+				LF0A4B152FE2BFBD00328220 /* WebDocumentSurfaceView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -407,7 +459,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.owl.g04lstr34k;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -445,7 +497,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.owl.g04lstr34k;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
